@@ -1,8 +1,41 @@
-# Pastas de agentes e ferramentas internas
+# ==========================================
+# EuOdonto - .gitignore Robusto
+# ==========================================
+
+# Ferramentas Internas e Agentes AI
 .agents/
 .gemini/
+*.log
 
-# Arquivos do sistema operacional
+# Arquivos de Configuração Local e Segredos
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Editores de Código e IDEs
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Arquivos do Sistema Operacional
 Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
 desktop.ini
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# Node/npm (caso o projeto seja expandido no futuro)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
