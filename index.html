@@ -576,13 +576,13 @@
         const formStatus = document.getElementById('formStatus');
         const btnResetForm = document.getElementById('btn-reset-form');
         const btnSubmitForm = document.getElementById('btn-submit-form');
-        const formInputs = contactForm.querySelectorAll('input, select, textarea');
+        const formInputs = contactForm.querySelectorAll('input:not([type="hidden"]), select, textarea');
 
         // Limpa os estilos de erro quando o usuário interage com o campo
         formInputs.forEach(input => {
             const clearError = () => {
                 const formGroup = input.closest('.form-group');
-                if (formGroup.classList.contains('has-error')) {
+                if (formGroup && formGroup.classList.contains('has-error')) {
                     formGroup.classList.remove('has-error');
                 }
             };
@@ -599,6 +599,8 @@
 
             formInputs.forEach(input => {
                 const formGroup = input.closest('.form-group');
+                if (!formGroup) return;
+                
                 let isInputValid = true;
 
                 if (input.hasAttribute('required') && !input.value.trim()) {
