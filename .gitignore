@@ -1,0 +1,8 @@
+# Pastas de agentes e ferramentas internas
+.agents/
+.gemini/
+
+# Arquivos do sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store

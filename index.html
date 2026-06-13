@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EuOdonto | Clínica Odontológica em São Paulo</title>
+    <meta name="description" content="A EuOdonto oferece tratamentos odontológicos de alta qualidade em São Paulo. Cuide do seu sorriso com as melhores dentistas da região. Agende sua consulta!">
+    <meta name="keywords" content="dentista São Paulo, clínica odontológica, ortodontia, implante dentário, clareamento dental, Parque Cocaia">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="EuOdonto - Página inicial">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-tooth"></i>
+                </div>
+                <span class="logo-text">Eu<strong>Odonto</strong></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu" aria-label="Menu principal">
+                <a href="#home" class="nav-link">Início</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#equipe" class="nav-link">Nossa Equipe</a>
+                <a href="#contato" class="nav-link">Contato</a>
+                <a href="https://wa.me/5511950708904?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" class="btn btn-primary nav-cta" id="btn-header-cta">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Agendar Consulta
+                </a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-star"></i>
+                    <span>Clínica Odontológica de Excelência em São Paulo</span>
+                </div>
+                <h1 class="hero-title">
+                    O sorriso dos<br>
+                    <span class="highlight">seus sonhos</span><br>
+                    começa aqui.
+                </h1>
+                <p class="hero-subtitle">
+                    Cuidado odontológico humanizado e de alta qualidade no coração do Parque Cocaia.
+                    Sua saúde bucal e seu bem-estar são a nossa prioridade.
+                </p>
+                <div class="hero-actions">
+                    <a href="https://wa.me/5511950708904?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" class="btn btn-primary btn-large" id="btn-hero-agendar">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        Agende sua Consulta
+                    </a>
+                    <a href="#servicos" class="btn btn-outline btn-large" id="btn-hero-servicos">
+                        Conheça nossos Serviços
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>+2.000</strong>
+                        <span>Pacientes Satisfeitos</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>10+</strong>
+                        <span>Anos de Experiência</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>98%</strong>
+                        <span>Aprovação dos Pacientes</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                         alt="Consultório odontológico moderno da EuOdonto com equipamentos de última geração"
+                         class="hero-img">
+                    <div class="hero-card hero-card-1">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div>
+                            <strong>100% Seguro</strong>
+                            <span>Protocolos rigorosos de higiene</span>
+                        </div>
+                    </div>
+                    <div class="hero-card hero-card-2">
+                        <i class="fa-solid fa-face-smile-beam"></i>
+                        <div>
+                            <strong>Sem Dor</strong>
+                            <span>Anestesia moderna e confortável</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVIÇOS ========== -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">O que oferecemos</span>
+                <h2 class="section-title">Tratamentos para cada <span class="highlight">sorriso</span></h2>
+                <p class="section-sub">Oferecemos uma ampla gama de tratamentos odontológicos com tecnologia de ponta e um atendimento personalizado para cada paciente.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" id="service-ortodontia">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-teeth"></i>
+                    </div>
+                    <h3>Ortodontia</h3>
+                    <p>Aparelhos fixos, removíveis e alinhadores invisíveis (Invisalign) para o alinhamento perfeito dos seus dentes.</p>
+                    <span class="service-link">Saiba mais <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+                <div class="service-card" id="service-clareamento">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h3>Clareamento Dental</h3>
+                    <p>Tecnologia LED de última geração para um sorriso até 8 tons mais branco em uma única sessão.</p>
+                    <span class="service-link">Saiba mais <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+                <div class="service-card" id="service-implante">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-tooth"></i>
+                    </div>
+                    <h3>Implante Dentário</h3>
+                    <p>Reposição de dentes perdidos com implantes de titânio de alta durabilidade e estética natural.</p>
+                    <span class="service-link">Saiba mais <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+                <div class="service-card" id="service-estetica">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3>Estética Dental</h3>
+                    <p>Facetas de porcelana, lentes de contato dental e resinas compostas para um sorriso impecável.</p>
+                    <span class="service-link">Saiba mais <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+                <div class="service-card" id="service-prevencao">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3>Prevenção e Limpeza</h3>
+                    <p>Profilaxia dental, aplicação de flúor e orientações para manter sua saúde bucal em dia.</p>
+                    <span class="service-link">Saiba mais <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+                <div class="service-card" id="service-odontopediatria">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-child"></i>
+                    </div>
+                    <h3>Odontopediatria</h3>
+                    <p>Atendimento especializado e lúdico para crianças, criando uma relação saudável com a odontologia desde cedo.</p>
+                    <span class="service-link">Saiba mais <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EQUIPE ========== -->
+    <section id="equipe" class="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Quem cuida de você</span>
+                <h2 class="section-title">Conheça nossa <span class="highlight">equipe</span></h2>
+                <p class="section-sub">Dentistas apaixonadas pelo que fazem, dedicadas ao conforto e à saúde bucal de cada paciente com tratamentos modernos e humanizados.</p>
+            </div>
+
+            <div class="team-grid">
+                <!-- Dra. Queren -->
+                <div class="team-card" id="card-dra-queren">
+                    <div class="team-photo-wrapper">
+                        <img src="dra-queren.png"
+                             alt="Foto da Dra. Queren Cardoso Camelo Borba, dentista da EuOdonto"
+                             class="team-photo">
+                        <div class="team-overlay">
+                            <a href="https://wa.me/5511950708904?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Queren." target="_blank" class="btn btn-primary btn-sm">
+                                <i class="fa-brands fa-whatsapp"></i> Agendar com ela
+                            </a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <div class="team-meta">
+                            <h3>Dra. Queren Cardoso <br>Camelo Borba</h3>
+                            <span class="team-specialty">Ortodontia & Estética Dental</span>
+                        </div>
+                        <p class="team-bio">Especialista em ortodontia e estética dental, a Dra. Queren é conhecida pelo atendimento cuidadoso e pela capacidade de transformar sorrisos com precisão e delicadeza. Sua abordagem humanizada coloca o paciente sempre em primeiro lugar.</p>
+                        <div class="team-badges">
+                            <span class="badge"><i class="fa-solid fa-graduation-cap"></i> CRO-SP Certificada</span>
+                            <span class="badge"><i class="fa-solid fa-award"></i> Especialista em Ortodontia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dra. Alexia -->
+                <div class="team-card" id="card-dra-alexia">
+                    <div class="team-photo-wrapper">
+                        <img src="dra-alexia.png"
+                             alt="Foto da Dra. Alexia Fernanda, dentista da EuOdonto"
+                             class="team-photo">
+                        <div class="team-overlay">
+                            <a href="https://wa.me/5511950708904?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Alexia." target="_blank" class="btn btn-primary btn-sm">
+                                <i class="fa-brands fa-whatsapp"></i> Agendar com ela
+                            </a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <div class="team-meta">
+                            <h3>Dra. Alexia Fernanda</h3>
+                            <span class="team-specialty">Implantodontia & Reabilitação Oral</span>
+                        </div>
+                        <p class="team-bio">Com vasta experiência em implantodontia e reabilitação oral, a Dra. Alexia devolve a autoestima dos seus pacientes por meio de sorrisos funcionais e belos. Seu compromisso com a atualização constante garante os melhores resultados.</p>
+                        <div class="team-badges">
+                            <span class="badge"><i class="fa-solid fa-graduation-cap"></i> CRO-SP Certificada</span>
+                            <span class="badge"><i class="fa-solid fa-award"></i> Mestre em Implantodontia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== DEPOIMENTOS ========== -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">O que dizem nossos pacientes</span>
+                <h2 class="section-title">Sorrisos que <span class="highlight">falam por si</span></h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"A Dra. Queren transformou o meu sorriso! Fiz o tratamento de ortodontia com ela e o resultado foi incrível. O atendimento é muito cuidadoso e acolhedor."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AM</div>
+                        <div>
+                            <strong>Ana Mendes</strong>
+                            <span>Paciente há 2 anos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Fiz implante com a Dra. Alexia e superou todas as minhas expectativas. Profissional altamente qualificada, clínica limpa e organizada. Super recomendo!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RC</div>
+                        <div>
+                            <strong>Roberto Costa</strong>
+                            <span>Paciente há 3 anos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Tinha muito medo de dentista, mas na EuOdonto me sinto completamente à vontade. O atendimento é humanizado e as dentistas explicam tudo com paciência."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LS</div>
+                        <div>
+                            <strong>Larissa Santos</strong>
+                            <span>Paciente há 1 ano</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Estamos aqui por você</span>
+                <h2 class="section-title">Venha nos <span class="highlight">visitar</span></h2>
+                <p class="section-sub">Agende sua consulta agora mesmo. Estamos prontos para transformar o seu sorriso!</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Barra Lateral: Informações e Mapa -->
+                <div class="contact-sidebar">
+                    <!-- Informações -->
+                    <div class="contact-info">
+                        <div class="info-block">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Endereço</h4>
+                                <p>R. Antônio Comenale, 142A<br>Parque Cocaia, São Paulo - SP<br>CEP: 04850-010</p>
+                            </div>
+                        </div>
+
+                        <div class="info-block">
+                            <div class="info-icon">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>WhatsApp &amp; Telefone</h4>
+                                <p>(11) 95070-8904</p>
+                            </div>
+                        </div>
+
+                        <div class="info-block">
+                            <div class="info-icon">
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Horário de Atendimento</h4>
+                                <p>Segunda a Sexta: 08h – 18h<br>Sábado: 08h – 13h</p>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/5511950708904?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20EuOdonto." target="_blank" class="btn btn-whatsapp btn-large" id="btn-whatsapp-contato">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            Fale Conosco via WhatsApp
+                        </a>
+                    </div>
+
+                    <!-- Mapa -->
+                    <div class="contact-map">
+                        <div class="map-wrapper">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.3784!2d-46.6967!3d-23.7127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce4a77c2a1e237%3A0x0!2sR.%20Ant%C3%B4nio%20Comenale%2C%20142A%20-%20Parque%20Cocaia%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2004850-010!5e0!3m2!1spt-BR!2sbr!4v1681000000000!5m2!1spt-BR!2sbr"
+                                width="100%"
+                                height="100%"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Localização da EuOdonto no Google Maps">
+                            </iframe>
+                        </div>
+                        <a href="https://maps.google.com/?q=R.+Antonio+Comenale,+142A,+Parque+Cocaia,+Sao+Paulo+SP" target="_blank" class="map-link" id="btn-maps">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                            Como Chegar
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contato -->
+                <div class="contact-form-wrapper">
+                    <div class="form-header">
+                        <h3>Envie uma Mensagem</h3>
+                        <p>Preencha os campos abaixo para agendar seu pré-atendimento ou tirar dúvidas.</p>
+                    </div>
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="form-name">Nome Completo</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="form-name" name="name" placeholder="Ex: João Silva" required>
+                            </div>
+                            <span class="error-message">Por favor, insira seu nome completo.</span>
+                        </div>
+
+                        <div class="form-row-duo">
+                            <div class="form-group">
+                                <label for="form-email">E-mail</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <input type="email" id="form-email" name="email" placeholder="Ex: joao@email.com" required>
+                                </div>
+                                <span class="error-message">Por favor, insira um e-mail válido.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone">WhatsApp / Telefone</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input type="tel" id="form-phone" name="phone" placeholder="Ex: (11) 99999-9999" required>
+                                </div>
+                                <span class="error-message">Por favor, insira seu telefone ou WhatsApp.</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-treatment">Tratamento de Interesse</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-briefcase-medical"></i>
+                                <select id="form-treatment" name="treatment" required>
+                                    <option value="" disabled selected>Selecione um tratamento</option>
+                                    <option value="Ortodontia">Ortodontia</option>
+                                    <option value="Clareamento Dental">Clareamento Dental</option>
+                                    <option value="Implante Dentário">Implante Dentário</option>
+                                    <option value="Estética Dental">Estética Dental</option>
+                                    <option value="Prevenção e Limpeza">Prevenção e Limpeza</option>
+                                    <option value="Odontopediatria">Odontopediatria</option>
+                                    <option value="Outros">Outros / Não tenho certeza</option>
+                                </select>
+                            </div>
+                            <span class="error-message">Por favor, selecione uma opção.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-message">Sua Mensagem</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-comment-dots"></i>
+                                <textarea id="form-message" name="message" rows="4" placeholder="Como podemos te ajudar? Se desejar, sugira dias e horários para agendamento." required></textarea>
+                            </div>
+                            <span class="error-message">Por favor, escreva uma mensagem.</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit" id="btn-submit-form">
+                            <span>Enviar Mensagem</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+
+                    <div class="form-status" id="formStatus">
+                        <div class="status-content">
+                            <div class="status-icon">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <h4>Mensagem enviada com sucesso!</h4>
+                            <p>Agradecemos o seu contato. Nossa equipe retornará via WhatsApp em breve para dar andamento ao seu atendimento.</p>
+                            <button type="button" class="btn btn-outline btn-sm" id="btn-reset-form">
+                                Enviar Nova Mensagem
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#home" class="logo" aria-label="EuOdonto">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-tooth"></i>
+                    </div>
+                    <span class="logo-text">Eu<strong>Odonto</strong></span>
+                </a>
+                <p>Transformando sorrisos e vidas em São Paulo com cuidado, tecnologia e muito carinho.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram da EuOdonto" id="link-instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook da EuOdonto" id="link-facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/5511950708904" target="_blank" aria-label="WhatsApp da EuOdonto" id="link-whatsapp-footer"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#equipe">Nossa Equipe</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="#servicos">Ortodontia</a></li>
+                    <li><a href="#servicos">Clareamento Dental</a></li>
+                    <li><a href="#servicos">Implante Dentário</a></li>
+                    <li><a href="#servicos">Estética Dental</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contato</h4>
+                <p><i class="fa-solid fa-location-dot"></i> R. Antônio Comenale, 142A<br>Parque Cocaia, SP</p>
+                <p><i class="fa-brands fa-whatsapp"></i> (11) 95070-8904</p>
+                <p><i class="fa-regular fa-clock"></i> Seg–Sex: 08h–18h | Sáb: 08h–13h</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 EuOdonto – Clínica Odontológica. Todos os direitos reservados.</p>
+                <p>Desenvolvido com <i class="fa-solid fa-heart" style="color: var(--orange);"></i> em São Paulo</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Flutuante -->
+    <a href="https://wa.me/5511950708904?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20EuOdonto." target="_blank" class="whatsapp-float" id="btn-whatsapp-float" aria-label="Fale com a EuOdonto pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Agende pelo WhatsApp!</span>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // ---- Mobile Menu ----
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        mobileToggle.addEventListener('click', () => {
+            const isOpen = navMenu.classList.toggle('active');
+            mobileToggle.classList.toggle('active', isOpen);
+            mobileToggle.setAttribute('aria-expanded', isOpen);
+        });
+
+        document.querySelectorAll('.nav-link, .nav-cta').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileToggle.classList.remove('active');
+                mobileToggle.setAttribute('aria-expanded', false);
+            });
+        });
+
+        // ---- Header scroll ----
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // ---- Scroll reveal ----
+        const revealEls = document.querySelectorAll('.service-card, .team-card, .testimonial-card, .info-block');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
+        revealEls.forEach(el => {
+            el.classList.add('reveal');
+            observer.observe(el);
+        });
+
+        // ---- Formulário de Contato (Validação e Envio) ----
+        const contactForm = document.getElementById('contactForm');
+        const formStatus = document.getElementById('formStatus');
+        const btnResetForm = document.getElementById('btn-reset-form');
+        const btnSubmitForm = document.getElementById('btn-submit-form');
+        const formInputs = contactForm.querySelectorAll('input, select, textarea');
+
+        // Limpa os estilos de erro quando o usuário interage com o campo
+        formInputs.forEach(input => {
+            const clearError = () => {
+                const formGroup = input.closest('.form-group');
+                if (formGroup.classList.contains('has-error')) {
+                    formGroup.classList.remove('has-error');
+                }
+            };
+            input.addEventListener('input', clearError);
+            if (input.tagName === 'SELECT') {
+                input.addEventListener('change', clearError);
+            }
+        });
+
+        // Manipulador de Envio
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            let isFormValid = true;
+
+            formInputs.forEach(input => {
+                const formGroup = input.closest('.form-group');
+                let isInputValid = true;
+
+                if (input.hasAttribute('required') && !input.value.trim()) {
+                    isInputValid = false;
+                } else if (input.type === 'email' && input.value.trim()) {
+                    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailPattern.test(input.value.trim())) {
+                        isInputValid = false;
+                    }
+                }
+
+                if (!isInputValid) {
+                    formGroup.classList.add('has-error');
+                    isFormValid = false;
+                } else {
+                    formGroup.classList.remove('has-error');
+                }
+            });
+
+            if (isFormValid) {
+                // Alterar botão para estado de envio (loading)
+                const btnText = btnSubmitForm.querySelector('span');
+                const btnIcon = btnSubmitForm.querySelector('i');
+                
+                btnSubmitForm.disabled = true;
+                btnText.textContent = 'Enviando...';
+                btnIcon.className = 'fa-solid fa-circle-notch fa-spin';
+
+                // Simulação de requisição AJAX/API (1.5 segundos)
+                setTimeout(() => {
+                    // Ocultar formulário de forma suave e exibir mensagem de sucesso
+                    contactForm.classList.add('hidden');
+                    formStatus.classList.add('active');
+
+                    // Resetar o botão de envio
+                    btnSubmitForm.disabled = false;
+                    btnText.textContent = 'Enviar Mensagem';
+                    btnIcon.className = 'fa-solid fa-paper-plane';
+
+                    // Resetar campos do formulário
+                    contactForm.reset();
+                }, 1500);
+            }
+        });
+
+        // Reiniciar formulário
+        btnResetForm.addEventListener('click', () => {
+            formStatus.classList.remove('active');
+            contactForm.classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
