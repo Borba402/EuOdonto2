@@ -385,7 +385,12 @@
                         <h3>Envie uma Mensagem</h3>
                         <p>Preencha os campos abaixo para agendar seu pré-atendimento ou tirar dúvidas.</p>
                     </div>
-                    <form class="contact-form" id="contactForm" novalidate>
+                    <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+                        <!-- Configurações do Web3Forms -->
+                        <input type="hidden" name="access_key" value="d3e98858-2178-4166-94e5-1d5dc777fd52">
+                        <input type="hidden" name="subject" value="Novo contato da Landing Page - EuOdonto">
+                        <input type="hidden" name="from_name" value="EuOdonto Landing Page">
+
                         <div class="form-group">
                             <label for="form-name">Nome Completo</label>
                             <div class="input-wrapper">
@@ -622,20 +627,42 @@
                 btnText.textContent = 'Enviando...';
                 btnIcon.className = 'fa-solid fa-circle-notch fa-spin';
 
-                // Simulação de requisição AJAX/API (1.5 segundos)
-                setTimeout(() => {
-                    // Ocultar formulário de forma suave e exibir mensagem de sucesso
-                    contactForm.classList.add('hidden');
-                    formStatus.classList.add('active');
+                // Preparar dados do formulário
+                const formData = new FormData(contactForm);
+                const formObject = Object.fromEntries(formData);
+                const jsonPayload = JSON.stringify(formObject);
 
-                    // Resetar o botão de envio
+                // Requisição Fetch para a API do Web3Forms
+                fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: jsonPayload
+                })
+                .then(async (response) => {
+                    const result = await response.json();
+                    if (response.status === 200 && result.success) {
+                        // Ocultar formulário de forma suave e exibir mensagem de sucesso
+                        contactForm.classList.add('hidden');
+                        formStatus.classList.add('active');
+                        contactForm.reset();
+                    } else {
+                        // Tratar erro retornado pela API
+                        alert('Houve um problema ao enviar o formulário: ' + (result.message || 'Erro desconhecido.'));
+                    }
+                })
+                .catch(error => {
+                    console.error('Erro de envio:', error);
+                    alert('Falha na conexão com o servidor. Verifique sua conexão de internet e tente novamente.');
+                })
+                .finally(() => {
+                    // Restaurar estado padrão do botão de envio
                     btnSubmitForm.disabled = false;
                     btnText.textContent = 'Enviar Mensagem';
                     btnIcon.className = 'fa-solid fa-paper-plane';
-
-                    // Resetar campos do formulário
-                    contactForm.reset();
-                }, 1500);
+                });
             }
         });
 
